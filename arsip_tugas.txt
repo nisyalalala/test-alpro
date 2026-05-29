@@ -1,0 +1,15 @@
+ARSIP TUGAS MAHASISWA
+=============================
+
+DAFTAR TUGAS AKTIF
+-----------------------------
+Tidak ada tugas aktif.
+
+DAFTAR TUGAS SELESAI
+-----------------------------
+Tugas ke-1
+Nama Tugas  : responsi
+Mata Kuliah : alpro
+Deadline    : sebentar lagi
+Status      : Selesai
+
